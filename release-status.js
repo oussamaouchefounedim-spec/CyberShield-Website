@@ -7,7 +7,7 @@
   const messages = {
     fr: {
       date: "Publi\u00e9e le", notes: "Notes de version",
-      noRelease: "Aucune version publique n'est actuellement disponible.",
+      noRelease: "T\u00e9l\u00e9chargement en pr\u00e9paration. Aucun paquet public n'est actuellement disponible.",
       loadError: "Les informations de version ne peuvent pas \u00eatre charg\u00e9es. Les liens de t\u00e9l\u00e9chargement restent d\u00e9sactiv\u00e9s.",
       preview: "Pr\u00e9version publi\u00e9e", public: "Version publi\u00e9e",
       latestPreview: "Derni\u00e8re pr\u00e9version", latestPublic: "Derni\u00e8re version publique",
@@ -18,7 +18,7 @@
     },
     en: {
       date: "Published on", notes: "Release notes",
-      noRelease: "No public version is currently available.",
+      noRelease: "Downloads are being prepared. No public package is currently available.",
       loadError: "Release information could not be loaded. Download links remain disabled.",
       preview: "Preview published", public: "Version published",
       latestPreview: "Latest preview", latestPublic: "Latest public version",
@@ -29,7 +29,7 @@
     },
     es: {
       date: "Publicada el", notes: "Notas de versi\u00f3n",
-      noRelease: "Actualmente no hay ninguna versi\u00f3n p\u00fablica disponible.",
+      noRelease: "Las descargas est\u00e1n en preparaci\u00f3n. No hay ning\u00fan paquete p\u00fablico disponible.",
       loadError: "No se pudo cargar la informaci\u00f3n de la versi\u00f3n. Las descargas permanecen desactivadas.",
       preview: "Versi\u00f3n preliminar publicada", public: "Versi\u00f3n publicada",
       latestPreview: "\u00daltima versi\u00f3n preliminar", latestPublic: "\u00daltima versi\u00f3n p\u00fablica",
@@ -40,7 +40,7 @@
     },
     ar: {
       date: "\u0646\u064f\u0634\u0631\u062a \u0641\u064a", notes: "\u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0627\u0644\u0625\u0635\u062f\u0627\u0631",
-      noRelease: "\u0644\u0627 \u064a\u062a\u0648\u0641\u0631 \u0625\u0635\u062f\u0627\u0631 \u0639\u0627\u0645 \u062d\u0627\u0644\u064a\u0627\u064b.",
+      noRelease: "\u0627\u0644\u062a\u0646\u0632\u064a\u0644\u0627\u062a \u0642\u064a\u062f \u0627\u0644\u062a\u062d\u0636\u064a\u0631. \u0644\u0627 \u062a\u062a\u0648\u0641\u0631 \u062d\u0632\u0645\u0629 \u0639\u0627\u0645\u0629 \u062d\u0627\u0644\u064a\u0627\u064b.",
       loadError: "\u062a\u0639\u0630\u0631 \u062a\u062d\u0645\u064a\u0644 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u0625\u0635\u062f\u0627\u0631. \u062a\u0645 \u062a\u0639\u0637\u064a\u0644 \u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u062a\u0646\u0632\u064a\u0644.",
       preview: "\u0646\u0633\u062e\u0629 \u0645\u0639\u0627\u064a\u0646\u0629 \u0645\u0646\u0634\u0648\u0631\u0629", public: "\u0646\u0633\u062e\u0629 \u0645\u0646\u0634\u0648\u0631\u0629",
       latestPreview: "\u0623\u062d\u062f\u062b \u0645\u0639\u0627\u064a\u0646\u0629", latestPublic: "\u0623\u062d\u062f\u062b \u0646\u0633\u062e\u0629 \u0639\u0627\u0645\u0629",
