@@ -1,0 +1,27 @@
+/* Download cards stay visible while unpublished files remain explicitly disabled. */
+.download-section, .download-grid--packages, .download-grid--packages > .download-card { min-width: 0; max-width: 100%; }
+.download-section h2, .download-card h3, .download-option-heading strong { max-width: 100%; overflow-wrap: anywhere; }
+.download-grid--packages { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+.download-card--platform, .download-card--info { min-width: 0; }
+.download-options { display: grid; gap: 12px; }
+.download-option { display: grid; align-content: start; gap: 9px; min-width: 0; padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
+.download-option-heading { display: grid; gap: 4px; min-width: 0; }
+.download-option-heading > span, .package-status { margin: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.download-option .button { align-self: flex-start; max-width: 100%; white-space: normal; }
+.download-option .button:disabled { opacity: .58; cursor: not-allowed; transform: none; box-shadow: none; }
+.package-facts { display: grid; gap: 7px; margin: 0; }
+.package-facts > div { display: grid; gap: 2px; min-width: 0; }
+.package-facts dd { margin: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.package-facts code { direction: ltr; text-align: start; }
+.availability-note { padding: 12px; border: 1px solid var(--line); border-inline-start: 3px solid var(--amber); border-radius: 10px; background: var(--surface-2); color: var(--text); }
+.download-facts { display: grid; gap: 10px; }
+.download-facts > div { display: grid; gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.download-facts dd { margin: 0; overflow-wrap: anywhere; }
+.download-guide { margin-top: auto; }
+@media (max-width: 1100px) { .download-grid--packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .download-grid--packages { grid-template-columns: 1fr; } }
+
+.download-option .button[aria-disabled="true"] { opacity: .58; cursor: not-allowed; transform: none; box-shadow: none; }
+.release-notes { margin-top: 12px; color: var(--muted); }
+.release-notes summary { cursor: pointer; color: var(--text); font-weight: 650; }
+.release-notes p { white-space: pre-wrap; overflow-wrap: anywhere; }
