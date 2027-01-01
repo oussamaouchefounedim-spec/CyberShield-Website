@@ -3,6 +3,7 @@
 .download-section h2, .download-card h3, .download-option-heading strong { max-width: 100%; overflow-wrap: anywhere; }
 .download-grid--packages { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
 .download-card--platform, .download-card--info { min-width: 0; }
+.download-head > .arch { flex: 0 0 auto; white-space: nowrap; }
 .download-options { display: grid; gap: 12px; }
 .download-option { display: grid; align-content: start; gap: 9px; min-width: 0; padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
 .download-option-heading { display: grid; gap: 4px; min-width: 0; }
